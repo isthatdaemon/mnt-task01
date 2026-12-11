@@ -11,10 +11,17 @@ const info = `Real name: ${realName}\nUsername: ${userName}`;
 
 console.log(info);
 
+// const შევცვალოთ let ით
 
-// როგორ დავფიქსოთ error
-
-
-const Test = 25; //const შევცვალოთ let ით
+/* 
+const Test = 25;
 
 Test = 50;
+
+*/
+
+let Test = 25; //const შევცვალოთ let ით და 
+
+Test = 50;
+
+console.log(Test);
