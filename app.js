@@ -10,3 +10,11 @@ userName = "Ghoul911";
 const info = `Real name: ${realName}\nUsername: ${userName}`;
 
 console.log(info);
+
+
+// როგორ დავფიქსოთ error
+
+
+const Test = 25; //const შევცვალოთ let ით
+
+Test = 50;
