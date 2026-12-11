@@ -20,7 +20,7 @@ Test = 50;
 
 */
 
-let Test = 25; //const შევცვალოთ let ით
+let Test = 25;
 
 Test = 50;
 
