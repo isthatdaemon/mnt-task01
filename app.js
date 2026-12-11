@@ -17,7 +17,6 @@ console.log(info);
 const Test = 25;
 
 Test = 50;
-
 */
 
 let Test = 25;
